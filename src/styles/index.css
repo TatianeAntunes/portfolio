@@ -1,0 +1,61 @@
+@import "@glidejs/glide/dist/css/glide.core.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #0c0d14;
+    color: #dedeea;
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1a1b28;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #b026ff;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6d28d9;
+  }
+}
+
+@layer components {
+  .hover-scale {
+    transition: transform 0.3s ease;
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  .hover-lift {
+    transition: transform 0.3s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-5px);
+  }
+
+  .glide__slides {
+    align-items: center;
+  }
+
+  .glide__bullet--active {
+    background-color: #b026ff !important;
+    transform: scale(1.25);
+  }
+}
