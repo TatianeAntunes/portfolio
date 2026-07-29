@@ -1,3 +1,5 @@
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
 export const profile = {
   name: "Tatiane Antunes",
   shortName: "Tatiane",
@@ -9,7 +11,7 @@ export const profile = {
   github: "https://github.com/TatianeAntunes",
   linkedin: "https://www.linkedin.com/in/tatiane-antunes-devfront-end",
   instagram: "https://www.instagram.com/tatiane.antunes.s/",
-  profileImage: "/images/tatiDev.png",
+  profileImage: asset("/images/tatiDev.png"),
 };
 
 export const about =
@@ -70,7 +72,7 @@ export const projects: Project[] = [
     category: "Previsão do tempo",
     description:
       "Este é um aplicativo web de previsão do tempo. Uma pessoa digita (ou fala) o nome de uma cidade e o aplicativo mostra a temperatura e a umidade daquele lugar. Além disso, há um botão que pede a uma inteligência artificial uma sugestão de qual roupa usar com base no clima.",
-    image: "/images/app-previsaoIA.jpg",
+    image: asset("/images/app-previsaoIA.jpg"),
     technologies: ["JavaScript", "HTML5", "CSS3", "Node.js", "Integração de IA"],
   },
   {
@@ -78,7 +80,7 @@ export const projects: Project[] = [
     category: "Landing page para cafeteria",
     description:
       "Landing page desenvolvida para uma cafeteria, com seção de boas-vindas, apresentação da marca, cardápio de produtos com preços e localização integrada ao Google Maps. O site conta com um agente de IA integrado, que funciona como assistente virtual para tirar dúvidas e atender os clientes em tempo real.",
-    image: "/images/projeto-cafeteria-ia.png",
+    image: asset("/images/projeto-cafeteria-ia.png"),
     technologies: ["JavaScript", "HTML5", "CSS3", "Agente de IA"],
   },
   {
@@ -86,7 +88,7 @@ export const projects: Project[] = [
     category: "Gerador de código com IA",
     description:
       "Ferramenta web que transforma descrições em texto em animações CSS prontas. O usuário digita a forma que imagina — como uma bola pingando — e uma IA integrada interpreta o pedido, gera o código HTML/CSS correspondente e exibe ao mesmo tempo o código gerado e o preview da animação funcionando em tempo real.",
-    image: "/images/projeto-css-gerador-ia.png",
+    image: asset("/images/projeto-css-gerador-ia.png"),
     technologies: ["JavaScript", "HTML5", "CSS3", "Integração de IA"],
   },
 ];
@@ -176,18 +178,18 @@ export const curiosityText = [
 ];
 
 export const curiosityImages = [
-  { src: "/images/curiosidade-gastronomia.jpeg", alt: "Prato de risoto negro com camarão" },
-  { src: "/images/curiosidade-taz.jpeg", alt: "Sr. Taz" },
-  { src: "/images/curiosidade-hackathon.jpeg", alt: "Evento de tecnologia" },
-  { src: "/images/curiosidade-xadrez.jpeg", alt: "Partida de xadrez" },
+  { src: asset("/images/curiosidade-gastronomia.jpeg"), alt: "Prato de risoto negro com camarão" },
+  { src: asset("/images/curiosidade-taz.jpeg"), alt: "Sr. Taz" },
+  { src: asset("/images/curiosidade-hackathon.jpeg"), alt: "Evento de tecnologia" },
+  { src: asset("/images/curiosidade-xadrez.jpeg"), alt: "Partida de xadrez" },
 ];
 
 export const galleryImages = [
-  { src: "/images/curiosidade-gwent.jpeg", alt: "Partida de Gwent" },
-  { src: "/images/curiosidade-cafe-chocolate.jpeg", alt: "Cafezinho e chocolate" },
-  { src: "/images/curiosidade-patins.jpeg", alt: "Patinando ao ar livre" },
-  { src: "/images/curiosidade-cafe-anotacoes.jpeg", alt: "Cafezinho e anotações" },
-  { src: "/images/curiosidade-totvs.jpeg", alt: "Apresentando na TOTVS" },
+  { src: asset("/images/curiosidade-gwent.jpeg"), alt: "Partida de Gwent" },
+  { src: asset("/images/curiosidade-cafe-chocolate.jpeg"), alt: "Cafezinho e chocolate" },
+  { src: asset("/images/curiosidade-patins.jpeg"), alt: "Patinando ao ar livre" },
+  { src: asset("/images/curiosidade-cafe-anotacoes.jpeg"), alt: "Cafezinho e anotações" },
+  { src: asset("/images/curiosidade-totvs.jpeg"), alt: "Apresentando na TOTVS" },
 ];
 
 export const curiosities = [
