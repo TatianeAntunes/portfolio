@@ -71,7 +71,7 @@ export const projects: Project[] = [
     title: "App de Previsão do Tempo com IA",
     category: "Previsão do tempo",
     description:
-      "Este é um aplicativo web de previsão do tempo. Uma pessoa digita (ou fala) o nome de uma cidade e o aplicativo mostra a temperatura e a umidade daquele lugar. Além disso, há um botão que pede a uma inteligência artificial uma sugestão de qual roupa usar com base no clima.",
+      "Este é um aplicativo web interativo de previsão do tempo. O usuário pode digitar ou utilizar comandos de voz para buscar uma cidade e visualizar, em tempo real, a temperatura e a umidade local. O grande diferencial é a integração com inteligência artificial, que analisa as condições climáticas e sugere o look ideal para o dia através de um clique.",
     image: asset("/images/app-previsaoIA.jpg"),
     technologies: ["JavaScript", "HTML5", "CSS3", "Node.js", "Integração de IA"],
   },
